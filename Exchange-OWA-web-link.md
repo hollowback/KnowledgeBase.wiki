@@ -7,6 +7,7 @@ https://xyz.domain.com/owa/?ItemID=AAIARgAAAAAAGkRzkKpmEc2byACqAC%2FEWgkAx8%2Fw3
 
 
 `
+
             var service = new ExchangeService(ExchangeVersion.Exchange2013); // Use Exchange2013 for compatibility
             service.Credentials = new WebCredentials("domain\\username", "password");
             service.Url = new Uri("https://servername/ews/exchange.asmx");
